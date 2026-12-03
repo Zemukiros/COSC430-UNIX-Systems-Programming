@@ -1,0 +1,25 @@
+COSC 430 - Phase 2 environment
+Captured at: 2026-12-02T21:36:59-05:00
+Working folder: /home/zemar/COSC430_Phase2_Project
+--- Ubuntu version ---
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04 LTS
+Release:	26.04
+Codename:	resolute
+--- Linux kernel ---
+Linux zemu 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+--- Compiler ---
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+--- CPU ---
+Architecture:                            x86_64
+CPU(s):                                  16
+Model name:                              Intel(R) Core(TM) Ultra 9 285H
+Hypervisor vendor:                       Microsoft
+--- Memory ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       648Mi       5.0Gi       3.5Mi       2.0Gi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- File system used for benchmarks ---
+ext2/ext3 .
+--- Virtualization (when detectable) ---
+wsl
